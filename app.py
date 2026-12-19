@@ -1056,5 +1056,3 @@ elif page == "ℹ️ About Project":
     st.caption(
         "Academic Machine Learning Project | Data Science Assignment 6"
     )
-
-</>
